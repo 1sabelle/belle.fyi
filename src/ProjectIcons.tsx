@@ -26,6 +26,17 @@ export function TideIcon() {
   )
 }
 
+// a star over a scrying bowl of still water, from the scry favicon
+export function ScryIcon() {
+  return (
+    <svg className="project-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 1.8 L13.1 5.4 L16.7 6.5 L13.1 7.6 L12 11.2 L10.9 7.6 L7.3 6.5 L10.9 5.4 Z" />
+      <path d="M2.5 13.4 q2.375 -1.8 4.75 0 t4.75 0 t4.75 0 t4.75 0 A9.5 7 0 0 1 2.5 13.4 Z" />
+      <rect x="8.5" y="20.8" width="7" height="1.7" rx="0.85" />
+    </svg>
+  )
+}
+
 // a star waking between code brackets, each bracket a pair of leaves.
 // cropped closer than the others because the brackets are wider than they are tall
 export function CuivienenIcon() {
